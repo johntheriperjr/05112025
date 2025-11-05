@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Blaka+Ink&family=Frijole&family=Hanalei&family=Honk&family=Lavishly+Yours&family=Monsieur+La+Doulaise&family=Moo+Lah+Lah&family=Nabla&family=Noto+Emoji:wght@300..700&family=Original+Surfer&family=Rock+3D&family=Rubik+80s+Fade&family=Rubik+Beastly&family=Rubik+Microbe&family=Rubik+Pixels&family=UnifrakturMaguntia&display=swap');
+body,html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+
+    width: 100vw;
+    height: 100vh;
+   background-color: black;
+    display: flex;
+
+}
+.b1{
+margin-right: auto;
+margin-left: auto;
+width: 1320px;
+height: 800px;
+
+  display: flex;
+  flex-wrap: wrap;
+
+}
+.a1{
+
+  width: 25%;
+height: 25%;
+
+
+}
+#e1{
+background-color: blue;
+font-family: "UnifrakturMaguntia", cursive;
+display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+#e2{
+background-color: rgb(20, 99, 20);
+font-family: "Lavishly Yours", cursive;
+  display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+
+    
+
+#e3{
+background-color: rgb(87, 0, 128);
+    font-family: "Monsieur La Doulaise", cursive;
+      display: flex;
+
+     justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+#e4{
+background-color: rgb(119, 128, 0);
+ font-family: "Rubik Beastly", system-ui;
+   display: flex;
+
+  justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e5{
+background-color: rgb(128, 0, 0);
+font-family: "Noto Emoji", sans-serif;
+  display: flex;
+
+     justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+#e6{
+background-color: rgb(45, 0, 128);
+font-family: "Honk", system-ui;
+  display: flex;
+
+     justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+#e7{
+background-color: rgb(0, 45, 128);
+  font-family: "Frijole", system-ui;
+    display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e8{
+background-color: rgb(128, 0, 64);
+  font-family: "Moo Lah Lah", sans-serif;
+    display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e9{
+background-color: rgb(126, 128, 0);
+  font-family: "Blaka Ink", system-ui;
+    display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e10{
+background-color: rgba(222, 223, 224, 0.692);
+  font-family: "Original Surfer", sans-serif;
+    display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e11{
+background-color: rgb(25, 12, 82);
+  font-family: "Hanalei", system-ui;
+  display: flex;
+
+     justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+#e12{
+background-color: rgb(243, 48, 185);
+  font-family: "Rubik Pixels", system-ui;
+    display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}#e13{
+background-color: rgb(72, 255, 0);
+  font-family: "Rubik Microbe", system-ui;
+    display: flex;
+
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e14{
+background-color: rgb(0, 255, 255);
+  font-family: "Rubik 80s Fade", system-ui;
+  display: flex;
+ justify-content: center;
+
+    align-items: center;
+    font-size: 30px;
+    
+}
+#e15{
+background-color: rgb(90, 23, 11);
+  font-family: "Rock 3D", system-ui;
+display: flex;
+     justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+#e16{
+background-color: rgb(171, 233, 26);
+  font-family: "Nabla", system-ui;
+  display: flex;
+ justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    
+}
